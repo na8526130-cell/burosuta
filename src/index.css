@@ -1,0 +1,201 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Lilita One', 'M PLUS Rounded 1c', 'Hiragino Maru Gothic ProN', sans-serif;
+    touch-action: none;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+}
+
+.font-brawl {
+  font-family: 'Lilita One', 'M PLUS Rounded 1c', sans-serif;
+  letter-spacing: 0.02em;
+}
+
+.font-brawl-jp {
+  font-family: 'M PLUS Rounded 1c', 'Lilita One', sans-serif;
+}
+
+/* Signature Supercell-style thick dark-purple outline text */
+.text-stroke-sm {
+  -webkit-text-stroke: 1.5px #180c2e;
+  paint-order: stroke fill;
+  text-shadow: 0 2px 0 #180c2e;
+}
+
+.text-stroke-md {
+  -webkit-text-stroke: 3.5px #180c2e;
+  paint-order: stroke fill;
+  text-shadow: 0 3px 0 #180c2e;
+}
+
+.text-stroke-lg {
+  -webkit-text-stroke: 5px #180c2e;
+  paint-order: stroke fill;
+  text-shadow: 0 4.5px 0 #180c2e;
+}
+
+.text-stroke-xl {
+  -webkit-text-stroke: 6.5px #180c2e;
+  paint-order: stroke fill;
+  text-shadow: 0 6px 0 #180c2e;
+}
+
+/* Signature skewed arcade buttons with thick border, top glossy bevel, hard offset shadow */
+.brawl-panel {
+  background: linear-gradient(180deg, #1b285c 0%, #0f173c 100%);
+  border: 3px solid #180c2e;
+  box-shadow: 0 4px 0 #090418, inset 0 2px 0 rgba(255, 255, 255, 0.22);
+}
+
+.brawl-panel-dark {
+  background: rgba(12, 18, 48, 0.86);
+  border: 2.5px solid #180c2e;
+  box-shadow: 0 3px 0 #090418, inset 0 1.5px 0 rgba(255, 255, 255, 0.14);
+}
+
+.brawl-btn {
+  position: relative;
+  border: 3.5px solid #180c2e;
+  transition: transform 90ms cubic-bezier(0.16, 1, 0.3, 1), filter 120ms ease;
+  cursor: pointer;
+}
+
+.brawl-btn::before {
+  content: '';
+  position: absolute;
+  inset: 2px 3px auto 3px;
+  height: 36%;
+  border-radius: 6px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.42) 0%, rgba(255, 255, 255, 0.0) 100%);
+  pointer-events: none;
+}
+
+.brawl-btn:hover:not(:disabled) {
+  filter: brightness(1.07);
+}
+
+.brawl-btn:active:not(:disabled) {
+  transform: translateY(3px) scale(0.975);
+}
+
+.brawl-btn-yellow {
+  background: linear-gradient(180deg, #ffeb3b 0%, #ffc400 58%, #f09000 100%);
+  box-shadow: 0 6px 0 #7a3b00, 0 9px 0 #180c2e, inset 0 2px 0 #fff799;
+}
+
+.brawl-btn-yellow:active:not(:disabled) {
+  box-shadow: 0 2px 0 #7a3b00, 0 4px 0 #180c2e, inset 0 2px 0 #fff799;
+}
+
+.brawl-btn-blue {
+  background: linear-gradient(180deg, #42dcff 0%, #168ef7 56%, #0c58c4 100%);
+  box-shadow: 0 5px 0 #072d6f, 0 7px 0 #180c2e, inset 0 2px 0 #9eefff;
+}
+
+.brawl-btn-blue:active:not(:disabled) {
+  box-shadow: 0 2px 0 #072d6f, 0 3px 0 #180c2e, inset 0 2px 0 #9eefff;
+}
+
+.brawl-btn-green {
+  background: linear-gradient(180deg, #74ff52 0%, #26c920 58%, #108519 100%);
+  box-shadow: 0 5px 0 #0a4d0f, 0 7px 0 #180c2e, inset 0 2px 0 #bdffab;
+}
+
+.brawl-btn-purple {
+  background: linear-gradient(180deg, #e06bff 0%, #9b30ff 56%, #6411b8 100%);
+  box-shadow: 0 5px 0 #370669, 0 7px 0 #180c2e, inset 0 2px 0 #f2c2ff;
+}
+
+.brawl-btn-red {
+  background: linear-gradient(180deg, #ff6b72 0%, #e62632 56%, #a6111c 100%);
+  box-shadow: 0 5px 0 #5f080f, 0 7px 0 #180c2e, inset 0 2px 0 #ffb3b7;
+}
+
+.brawl-btn-slate {
+  background: linear-gradient(180deg, #3c4d8a 0%, #233061 60%, #172047 100%);
+  box-shadow: 0 4px 0 #0d122e, 0 6px 0 #180c2e, inset 0 2px 0 rgba(255, 255, 255, 0.25);
+}
+
+.skew-brawl {
+  transform: skewX(-4deg);
+}
+
+.unskew-brawl {
+  transform: skewX(4deg);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars for Trophy Road / Brawl Pass horizontal tracks */
+.brawl-scroll::-webkit-scrollbar {
+  height: 10px;
+  width: 10px;
+}
+
+.brawl-scroll::-webkit-scrollbar-track {
+  background: rgba(10, 14, 38, 0.7);
+  border-radius: 6px;
+}
+
+.brawl-scroll::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #42dcff 0%, #168ef7 100%);
+  border: 2px solid #180c2e;
+  border-radius: 6px;
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes popIn {
+  0% { transform: scale(0.75); opacity: 0; }
+  70% { transform: scale(1.06); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes battlePulseGlow {
+  0%, 100% { filter: drop-shadow(0 0 8px rgba(255, 226, 60, 0.55)); }
+  50% { filter: drop-shadow(0 0 18px rgba(255, 226, 60, 0.9)); }
+}
+
+.animate-float-slow {
+  animation: floatSlow 3.2s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+  animation: spinSlow 18s linear infinite;
+}
+
+.animate-pop-in {
+  animation: popIn 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-battle-glow {
+  animation: battlePulseGlow 2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-spin-slow,
+  .animate-battle-glow {
+    animation: none;
+  }
+}

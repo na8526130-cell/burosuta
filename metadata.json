@@ -1,0 +1,6 @@
+{
+  "name": "ブロウアーク - 3Dアクションバトル",
+  "description": "本家の操作感とUIを忠実に再現した3Dトップダウン・マルチモードアクションバトル。4つのゲームモード、6体のファイター、トロフィーロード、ブロスタパス、スタードロップを搭載。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
